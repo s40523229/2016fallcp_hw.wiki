@@ -52,15 +52,15 @@ C槽/mde/mini2016fall/start.bat=> Y槽/users/yen.leo
 
 leo:快捷鍵
  
-+ i = 新增項目
++i = 新增項目
 
-+ u = 上移
++u = 上移
 
-+ d = 下移
++d = 下移
 
-+ l = 左移
++l = 左移
 
-+ r = 右移
++r = 右移
 
 把近端的index.html拉到瀏覽器檢測
 
