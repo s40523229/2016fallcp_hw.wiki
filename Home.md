@@ -21,3 +21,19 @@ https://github.com/mdecourse 2016fallcp
 程式能力：工具、特定格式 口語、文字、2D、3D、理論分析、實作→表達程式能力
 
 程式學習順序：Python3→javascript→C→C++→java
+# week4
+如何gitclone:
+
+1.C槽 > mde > mini2016fall > start
+
+2.cd tmp
+
+3.git clone (下載倉儲)
+
+git branch 所在分支
+
+git add -A 
+
+git commit -m "學號" 更改
+
+git push 上傳
