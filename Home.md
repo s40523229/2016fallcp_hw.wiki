@@ -22,20 +22,46 @@ https://github.com/mdecourse 2016fallcp
 
 程式學習順序：Python3→javascript→C→C++→java
 # week4
-如何gitclone:
+如何gitclone倉儲:
 
-1.C槽 > mde > mini2016fall > start
+C槽/mde/mini2016fall/start.bat
 
-2.cd tmp
-
-3.git clone (下載倉儲)
+git clone (下載倉儲)
 
 git branch 所在分支
 
 git add -A 
 
-git commit -m "學號" 更改
+git commit -m "學號"
 
 git push 上傳
+
+cd+名稱=更換目錄
+
+mkdir+名稱=建立子目錄 
+
 # week5
 雙十國慶
+# week6
+下載shareX : https://getsharex.com/
+
+上傳vimeo : https://vimeo.com/
+
+# week7
+C槽/mde/mini2016fall/start.bat=> Y槽/users/yen.leo
+
+leo:快捷鍵
+ 
++ i = 新增項目
+
++ u = 上移
+
++ d = 下移
+
++ l = 左移
+
++ r = 右移
+
+把近端的index.html拉到瀏覽器檢測
+
+
