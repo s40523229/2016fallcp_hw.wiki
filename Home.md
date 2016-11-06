@@ -1,4 +1,3 @@
-# Welcome to the 2016fallcp_hw wiki!
 # week1
 自學能力(英文+知識) + 程式能力(邏輯+數學) + 想像力(勇於挑戰) = 創造力
 
