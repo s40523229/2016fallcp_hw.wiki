@@ -1,4 +1,4 @@
-Welcome to the 2016fallcp_hw wiki!
+# Welcome to the 2016fallcp_hw wiki!
 # week1
 自學能力(英文+知識) + 程式能力(邏輯+數學) + 想像力(勇於挑戰) = 創造力
 
@@ -16,3 +16,9 @@ https://github.com/mdecourse 2016fallcp
 個人倉儲 https://github.com/s40523229
 
 個人網頁 https://s40523229.github.io/
+# week3
+課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
+
+程式能力：工具、特定格式 口語、文字、2D、3D、理論分析、實作→表達程式能力
+
+程式學習順序：Python3→javascript→C→C++→java
