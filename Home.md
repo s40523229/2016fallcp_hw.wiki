@@ -66,5 +66,17 @@ leo:快捷鍵
 
 把近端的index.html拉到瀏覽器檢測
 # week8
-leo 利用程式方法進行編輯解決問題
+leo editor利用程式方法管理資料
+有從屬關係的樹狀架構
+網誌
+Web blog = Webblog (WWW->broeser)
+  category
+  tag
+  search
+  data
+利用 pelican markdown 轉成 html
+
+
+
+
 
