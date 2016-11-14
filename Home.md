@@ -89,7 +89,7 @@ Web blog = Webblog (WWW->broeser)
  
   data
 
-利用 pelican markdown 轉成 html
+pelican 將 markdown 格式內容轉為有架構的 html
 
 
 
