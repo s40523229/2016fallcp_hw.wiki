@@ -65,9 +65,11 @@ leo:快捷鍵
 +r = 右移
 
 把近端的index.html拉到瀏覽器檢測
-# week8
+# week10
 leo editor利用程式方法管理資料
 有從屬關係的樹狀架構
+@edit與@batton用法
+try:except:用法
 網誌
 Web blog = Webblog (WWW->broeser)
   category
