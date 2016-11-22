@@ -34,8 +34,9 @@ cd 倉儲名稱
 
 git branch 所在分支
 
-git config --global user.name "John Doe"
-git config --global user.email johndoe@example.com
+git config --global user.name 
+
+git config --global user.email 
 
 git add -A 
 
