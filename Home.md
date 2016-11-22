@@ -30,6 +30,8 @@ C槽/mde/mini2016fall/start.bat
 
 git clone (下載倉儲)
 
+cd 倉儲名稱
+
 git branch 所在分支
 
 git add -A 
